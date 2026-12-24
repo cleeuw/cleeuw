@@ -1,6 +1,6 @@
 # Hi there 👋
 
-I'm a mathematician interested in gradient flows, optimal transport, and neural networks. More information can be found on my [website](cleeuw.github.io).
+Not much to see here, but you can take a look at my [website](https://cleeuw.github.io) if you want to know more about me.
 
 <p align="center">
   <a href="mailto:cleeuw@tuta.com"><img src="https://img.shields.io/badge/Email-Contact%20me-d14836?style=for-the-badge&logo=tuta&logoColor=white" alt="Email badge"></a>
